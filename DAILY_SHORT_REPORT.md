@@ -1,16 +1,16 @@
 # DAILY SHORT MARKET REPORT (美股量化空方每日決策日報)
-**產出時間**：`2026-12-01 02:48:32`
+**產出時間**：`2026-12-01 04:57:46`
 
 > **📊 評分方向性總覽（閱讀指南）**：
 > - **`MARKET REGIME SCORE` / `BREADTH WEAKNESS` / `VOLATILITY REGIME` / 個股 `SHORT SCORE` / 因子 A~D**：**分數越高（接近 100）代表越有利空方**；**分數越低（接近 0）代表越有利多方**。
 > - **`SQUEEZE RISK SCORE` (軋空風險) / `CATALYST RISK` (二元事件) / `CORRELATED SHORT RISK` (共線性風險)**：**⚠️ 分數越高代表做空危險度越高（不利空方 / 易被多方逼空），超過門檻時系統自動一票否決禁空！**
 
 ## 1. 大盤總體環境監控 (Macro & Market Regime Filter)
-- **大盤環境評分 (`MARKET REGIME SCORE`)**：**70.8 / 100**（越高越有利空方，<=40 有利多方）— `RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）`
+- **大盤環境評分 (`MARKET REGIME SCORE`)**：**69.2 / 100**（越高越有利空方，<=40 有利多方）— `RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）`
 - **空方部位操作準則**：【全面開放空方部位】指數均線破位且派發明顯（分數越高越有利空方），開放 A+ 與 A 級空單進場（1.0x 標準風險），若分數 > 70 且確認 Lower High 允許順勢加碼 (ADD)。
 - **總空頭曝險上限**：`100%`｜**大盤部位規模乘數**：`1.00x`
 - **市場寬度惡化評分 (`BREADTH WEAKNESS SCORE`)**：`45.5/100` — 寬度惡化評分 45.5/100（分數越高越有利空方，目前中性）｜高於 50MA 比例: 44.4%、高於 200MA 比例: 55.6%、52週新高減新低差: +2.2%、10日漲跌家數比 (A/D): 0.81
-- **波動與避險情緒 (`VOLATILITY REGIME SCORE`)**：`43.5/100` — 波動避險評分 43.5/100（分數越高代表恐慌升溫越有利空方）｜VIX: 21.96 (5日變化 -17.5%)、VIX/VIX3M 期限比: 0.97 【正價差 Contango】｜SPY Put/Call Ratio: 0.62（多空平衡/中性）
+- **波動與避險情緒 (`VOLATILITY REGIME SCORE`)**：`37.1/100` — 波動避險評分 37.1/100（分數越高代表恐慌升溫越有利空方）｜VIX: 21.26 (5日變化 -19.3%)、VIX/VIX3M 期限比: 0.94 【正價差 Contango】｜SPY Put/Call Ratio: 0.62（多空平衡/中性）
 
 ### 三大基準指數均線與派發日明細
 | 指數 | 收盤價 | 20EMA (位置) | 50SMA (位置) | 200SMA | 20日報酬 | 近25日派發天數 | 指數空方分 (越高越利空) |
@@ -34,8 +34,8 @@
 
 | 代碼 | 空方總分 (越高越利空) | 評級 | 執行狀態 | 現價 | 動態停損 (ATR) | 目標價 1 | 風報比 | 空方勝率 | 信心水準 |
 | :--- | ---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **MSTR** | **79.9** | `A` | `WATCH` | $79.55 | $89.54 | $32.02 | 1:2.00 | 61.6% | 76.8% |
-| **COIN** | **70.6** | `A` | `ENTRY` | $103.91 | $121.40 | $68.92 | 1:2.00 | 64.5% | 80.4% |
+| **MSTR** | **79.9** | `A` | `WATCH` | $79.55 | $89.54 | $32.02 | 1:2.00 | 61.2% | 76.2% |
+| **COIN** | **70.6** | `A` | `ENTRY` | $103.91 | $121.40 | $68.92 | 1:2.00 | 64.1% | 79.8% |
 
 ## 4. 結構/基本面看空但「暫不適合進場」名單 (Fundamentally Bearish — Wait/Watch)
 | 代碼 | 空方總分 (越高越利空) | 評級 | 狀態 | 暫不進場原因與等待條件 |
@@ -77,7 +77,7 @@
 ⸻
 TICKER: MSTR (Strategy Inc)
 SHORT SCORE: 79.9 / RATING: A （分數越高代表越有利空方；>=70 為 A/A+ 級空方候選，<40 代表有利多方應避開做空）
-MARKET REGIME: 70.8/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.96 (VIX/VIX3M 0.97)
+MARKET REGIME: 69.2/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.26 (VIX/VIX3M 0.94)
 SECTOR: Technology (XLK)｜20D 報酬: -9.8% (對比 SPY 超額報酬 -6.8%)｜板塊弱勢評分: 115.0（越高越弱勢/越有利空方）
 TREND: 趨勢破位評分 78/100（越高越有利空方）｜收盤 $79.55 vs 20EMA $101.41 (-2.7 ATR)、50DMA $133.39 (-40.4%)、200DMA $130.50 (-39.0%)｜頭部結構形成 (Lower-High / 雙頂破線)
 MOMENTUM: RSI(14): 27.8 【超賣區 <30 — 提防多方技術性反彈，不宜追空】｜MACD: -16.10 (柱狀體 Hist -2.06)
@@ -90,8 +90,8 @@ ENTRY ZONE: 跌破支撐 < $70.37 追空，或等待縮量反抽至 $78.56 – $
 TRIGGER: 等待帶量（>1.5x 均量）跌破 20D 支撐 $70.37，或反彈至 20EMA ($101.41) / VWAP ($80.56) 出現 Failed Bounce 轉弱訊號並確認 Lower High
 STOP: $89.54（動態波動度停損 2.40x ATR14 ($7.99) 結合近5日反壓高點 $91.38｜建議部位: 26 股 / 單筆最大承受風險 $508）
 TARGET 1: $32.02 / TARGET 2: $3.26
-RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 61.6%）
-CONFIDENCE: 76.8%（依資料完整度與因子共振度加權）
+RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 61.2%）
+CONFIDENCE: 76.2%（依資料完整度與因子共振度加權）
 
 ACTION: WATCH — 雖然中期結構看空，但短線嚴重超賣 (RSI 27.8)，切勿低檔追空！等待反抽至 20EMA ($101.41) 受阻再進場
 INVALIDATION: 日線收盤重新站上 $105.40（結構停損價 / 20EMA + 0.5x ATR）或收復 50DMA ($133.39) 即視為空頭邏輯失效
@@ -101,7 +101,7 @@ INVALIDATION: 日線收盤重新站上 $105.40（結構停損價 / 20EMA + 0.5x 
 ⸻
 TICKER: COIN (Coinbase Global, Inc.)
 SHORT SCORE: 70.6 / RATING: A （分數越高代表越有利空方；>=70 為 A/A+ 級空方候選，<40 代表有利多方應避開做空）
-MARKET REGIME: 70.8/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.96 (VIX/VIX3M 0.97)
+MARKET REGIME: 69.2/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.26 (VIX/VIX3M 0.94)
 SECTOR: Financial Services (XLF)｜20D 報酬: +0.6% (對比 SPY 超額報酬 +3.7%)｜板塊弱勢評分: 46.9（越高越弱勢/越有利空方）
 TREND: 趨勢破位評分 78/100（越高越有利空方）｜收盤 $103.91 vs 20EMA $122.05 (-2.5 ATR)、50DMA $156.38 (-33.6%)、200DMA $171.13 (-39.3%)｜頭部結構形成 (Lower-High / 雙頂破線)
 MOMENTUM: RSI(14): 30.6 【中性偏強區】｜MACD: -15.27 (柱狀體 Hist -0.37)
@@ -114,8 +114,8 @@ ENTRY ZONE: $103.39 – $122.05（20EMA / 5D-VWAP 反抽受阻壓力帶）
 TRIGGER: 【已觸發】弱勢反抽測試 20EMA ($122.05) 與 5D-VWAP ($105.19) 受阻回落，並跌破前日低點 $104.42 確認 Lower High
 STOP: $121.40（動態波動度停損 2.40x ATR14 ($7.29) 結合近5日反壓高點 $111.40｜建議部位: 29 股 / 單筆最大承受風險 $508）
 TARGET 1: $68.92 / TARGET 2: $42.69
-RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 64.5%）
-CONFIDENCE: 80.4%（依資料完整度與因子共振度加權）
+RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 64.1%）
+CONFIDENCE: 79.8%（依資料完整度與因子共振度加權）
 
 ACTION: ENTRY — 【現在適合做空 Actionable Short】已滿足進場觸發條件 （評級 A，空方總分 70.6/100 越有利空方）
 INVALIDATION: 日線收盤重新站上 $125.69（結構停損價 / 20EMA + 0.5x ATR）或收復 50DMA ($156.38) 即視為空頭邏輯失效
@@ -125,7 +125,7 @@ INVALIDATION: 日線收盤重新站上 $125.69（結構停損價 / 20EMA + 0.5x 
 ⸻
 TICKER: MARA (MARA Holdings, Inc.)
 SHORT SCORE: 65.4 / RATING: B （分數越高代表越有利空方；>=70 為 A/A+ 級空方候選，<40 代表有利多方應避開做空）
-MARKET REGIME: 70.8/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.96 (VIX/VIX3M 0.97)
+MARKET REGIME: 69.2/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.26 (VIX/VIX3M 0.94)
 SECTOR: Financial Services (XLF)｜20D 報酬: +0.6% (對比 SPY 超額報酬 +3.7%)｜板塊弱勢評分: 46.9（越高越弱勢/越有利空方）
 TREND: 趨勢破位評分 78/100（越高越有利空方）｜收盤 $5.77 vs 20EMA $6.38 (-0.9 ATR)、50DMA $8.35 (-30.9%)、200DMA $10.50 (-45.1%)｜頭部結構形成 (Lower-High / 雙頂破線)
 MOMENTUM: RSI(14): 39.4 【空方優勢動能帶 32–52（有利空方）】｜MACD: -0.71 (柱狀體 Hist +0.02)
@@ -138,8 +138,8 @@ ENTRY ZONE: 跌破支撐 < $4.92 追空，或等待縮量反抽至 $5.38 – $6.
 TRIGGER: 等待帶量（>1.5x 均量）跌破 20D 支撐 $4.92，或反彈至 20EMA ($6.38) / VWAP ($5.55) 出現 Failed Bounce 轉弱訊號並確認 Lower High
 STOP: $6.60（動態波動度停損 2.40x ATR14 ($0.70) 結合近5日反壓高點 $6.31｜建議部位: 0 股 / 單筆最大承受風險 $0）
 TARGET 1: $1.57 / TARGET 2: $0.01
-RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 53.7%）
-CONFIDENCE: 68.4%（依資料完整度與因子共振度加權）
+RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 53.3%）
+CONFIDENCE: 67.8%（依資料完整度與因子共振度加權）
 
 ACTION: WATCH — 【看空但暫不適合進場】基本面或技術面偏弱，惟尚未滿足進場 Trigger 或評級未達 A 級
 INVALIDATION: 日線收盤重新站上 $6.73（結構停損價 / 20EMA + 0.5x ATR）或收復 50DMA ($8.35) 即視為空頭邏輯失效
@@ -149,7 +149,7 @@ INVALIDATION: 日線收盤重新站上 $6.73（結構停損價 / 20EMA + 0.5x AT
 ⸻
 TICKER: LCID (Lucid Group, Inc.)
 SHORT SCORE: 63.7 / RATING: C （分數越高代表越有利空方；>=70 為 A/A+ 級空方候選，<40 代表有利多方應避開做空）
-MARKET REGIME: 70.8/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.96 (VIX/VIX3M 0.97)
+MARKET REGIME: 69.2/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.26 (VIX/VIX3M 0.94)
 SECTOR: Consumer Cyclical (XLY)｜20D 報酬: +4.3% (對比 SPY 超額報酬 +7.3%)｜板塊弱勢評分: 9.0（越高越弱勢/越有利空方）
 TREND: 趨勢破位評分 78/100（越高越有利空方）｜收盤 $2.75 vs 20EMA $2.94 (-0.6 ATR)、50DMA $3.42 (-19.5%)、200DMA $6.10 (-54.9%)｜頭部結構形成 (Lower-High / 雙頂破線)
 MOMENTUM: RSI(14): 42.2 【空方優勢動能帶 32–52（有利空方）】｜MACD: -0.25 (柱狀體 Hist -0.01)
@@ -162,8 +162,8 @@ ENTRY ZONE: 跌破支撐 < $2.47 追空，或等待縮量反抽至 $2.57 – $2.
 TRIGGER: 等待帶量（>1.5x 均量）跌破 20D 支撐 $2.47，或反彈至 20EMA ($2.94) / VWAP ($2.64) 出現 Failed Bounce 轉弱訊號並確認 Lower High
 STOP: $3.20（動態波動度停損 2.38x ATR14 ($0.31) 結合近5日反壓高點 $2.83｜建議部位: 0 股 / 單筆最大承受風險 $0）
 TARGET 1: $1.01 / TARGET 2: $0.01
-RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 40.7%）
-CONFIDENCE: 67.4%（依資料完整度與因子共振度加權）
+RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 40.3%）
+CONFIDENCE: 66.8%（依資料完整度與因子共振度加權）
 
 ACTION: WAIT — 【⚠️ 軋空風險一票否決】軋空風險評分達 78/100（分數越高越危險），暫勿做空
 INVALIDATION: 日線收盤重新站上 $3.20（結構停損價 / 20EMA + 0.5x ATR）或收復 50DMA ($3.42) 即視為空頭邏輯失效
@@ -173,7 +173,7 @@ INVALIDATION: 日線收盤重新站上 $3.20（結構停損價 / 20EMA + 0.5x AT
 ⸻
 TICKER: SMCI (Super Micro Computer, Inc.)
 SHORT SCORE: 63.4 / RATING: B （分數越高代表越有利空方；>=70 為 A/A+ 級空方候選，<40 代表有利多方應避開做空）
-MARKET REGIME: 70.8/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.96 (VIX/VIX3M 0.97)
+MARKET REGIME: 69.2/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.26 (VIX/VIX3M 0.94)
 SECTOR: Technology (SMH)｜20D 報酬: -14.0% (對比 SPY 超額報酬 -11.0%)｜板塊弱勢評分: 124.2（越高越弱勢/越有利空方）
 TREND: 趨勢破位評分 78/100（越高越有利空方）｜收盤 $23.78 vs 20EMA $26.41 (-1.1 ATR)、50DMA $33.58 (-29.2%)、200DMA $32.14 (-26.0%)｜頭部結構形成 (Lower-High / 雙頂破線)
 MOMENTUM: RSI(14): 38.2 【空方優勢動能帶 32–52（有利空方）】｜MACD: -2.88 (柱狀體 Hist +0.10)
@@ -186,8 +186,8 @@ ENTRY ZONE: $23.66 – $26.41（20EMA / 5D-VWAP 反抽受阻壓力帶）
 TRIGGER: 【已觸發】弱勢反抽測試 20EMA ($26.41) 與 5D-VWAP ($23.73) 受阻回落，並跌破前日低點 $22.91 確認 Lower High
 STOP: $28.39（動態波動度停損 1.98x ATR14 ($2.33) 結合近5日反壓高點 $26.37｜建議部位: 0 股 / 單筆最大承受風險 $0）
 TARGET 1: $14.56 / TARGET 2: $7.65
-RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 60.6%）
-CONFIDENCE: 76.2%（依資料完整度與因子共振度加權）
+RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 60.2%）
+CONFIDENCE: 75.6%（依資料完整度與因子共振度加權）
 
 ACTION: WATCH — 【看空但暫不適合進場】基本面或技術面偏弱，惟尚未滿足進場 Trigger 或評級未達 A 級
 INVALIDATION: 日線收盤重新站上 $28.39（結構停損價 / 20EMA + 0.5x ATR）或收復 50DMA ($33.58) 即視為空頭邏輯失效
@@ -197,7 +197,7 @@ INVALIDATION: 日線收盤重新站上 $28.39（結構停損價 / 20EMA + 0.5x A
 ⸻
 TICKER: AMD (Advanced Micro Devices, Inc.)
 SHORT SCORE: 63.0 / RATING: B （分數越高代表越有利空方；>=70 為 A/A+ 級空方候選，<40 代表有利多方應避開做空）
-MARKET REGIME: 70.8/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.96 (VIX/VIX3M 0.97)
+MARKET REGIME: 69.2/100（越高越有利空方）— RISK-OFF 空方環境（61–100分：有利空方 / 適合尋找空方 Setup）｜市場寬度惡化分 46/100｜VIX 21.26 (VIX/VIX3M 0.94)
 SECTOR: Technology (SMH)｜20D 報酬: -14.0% (對比 SPY 超額報酬 -11.0%)｜板塊弱勢評分: 124.2（越高越弱勢/越有利空方）
 TREND: 趨勢破位評分 78/100（越高越有利空方）｜收盤 $427.78 vs 20EMA $476.88 (-1.1 ATR)、50DMA $543.30 (-21.3%)、200DMA $435.12 (-1.7%)｜頭部結構形成 (Lower-High / 雙頂破線)
 MOMENTUM: RSI(14): 41.3 【空方優勢動能帶 32–52（有利空方）】｜MACD: -30.17 (柱狀體 Hist -7.62)
@@ -210,8 +210,8 @@ ENTRY ZONE: $425.64 – $476.88（20EMA / 5D-VWAP 反抽受阻壓力帶）
 TRIGGER: 【已觸發】弱勢反抽測試 20EMA ($476.88) 與 5D-VWAP ($422.18) 受阻回落，並跌破前日低點 $398.59 確認 Lower High
 STOP: $516.59（動態波動度停損 1.90x ATR14 ($46.72) 結合近5日反壓高點 $477.75｜建議部位: 0 股 / 單筆最大承受風險 $0）
 TARGET 1: $250.16 / TARGET 2: $116.94
-RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 60.4%）
-CONFIDENCE: 76.0%（依資料完整度與因子共振度加權）
+RISK / REWARD: 1 : 2.00（空方勝率估計 Bearish Probability: 60.0%）
+CONFIDENCE: 75.4%（依資料完整度與因子共振度加權）
 
 ACTION: WATCH — 【看空但暫不適合進場】基本面或技術面偏弱，惟尚未滿足進場 Trigger 或評級未達 A 級
 INVALIDATION: 日線收盤重新站上 $516.59（結構停損價 / 20EMA + 0.5x ATR）或收復 50DMA ($543.30) 即視為空頭邏輯失效
